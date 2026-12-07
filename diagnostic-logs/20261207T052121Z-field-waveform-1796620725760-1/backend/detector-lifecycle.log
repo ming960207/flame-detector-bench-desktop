@@ -1,0 +1,332 @@
+[2026-12-07T05:16:35.786Z] batch=- D2 POWER_ON state=COMMUNICATION_READY attempts=0 streak=0
+[2026-12-07T05:16:35.787Z] batch=- D2 RS485_RESPONSE state=COMMUNICATION_READY attempts=0 streak=0
+[2026-12-07T05:16:35.893Z] batch=- D3 POWER_ON state=COMMUNICATION_READY attempts=0 streak=0
+[2026-12-07T05:16:35.893Z] batch=- D3 RS485_RESPONSE state=COMMUNICATION_READY attempts=0 streak=0
+[2026-12-07T05:16:35.990Z] batch=- D4 POWER_ON state=COMMUNICATION_READY attempts=0 streak=0
+[2026-12-07T05:16:35.990Z] batch=- D4 RS485_RESPONSE state=COMMUNICATION_READY attempts=0 streak=0
+[2026-12-07T05:16:36.013Z] batch=- D5 POWER_ON state=COMMUNICATION_READY attempts=0 streak=0
+[2026-12-07T05:16:36.013Z] batch=- D5 RS485_RESPONSE state=COMMUNICATION_READY attempts=0 streak=0
+[2026-12-07T05:16:36.049Z] batch=- D6 POWER_ON state=COMMUNICATION_READY attempts=0 streak=0
+[2026-12-07T05:16:36.050Z] batch=- D6 RS485_RESPONSE state=COMMUNICATION_READY attempts=0 streak=0
+[2026-12-07T05:16:36.526Z] batch=- D2 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:16:36.574Z] batch=- D3 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:16:36.720Z] batch=- D4 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:16:36.778Z] batch=- D5 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:16:36.825Z] batch=- D6 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:16:36.994Z] batch=- D2 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:16:37.037Z] batch=- D3 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:16:37.071Z] batch=- D4 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:16:37.100Z] batch=- D5 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:16:37.126Z] batch=- D6 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:16:37.295Z] batch=- D1 POWER_ON state=COMMUNICATION_READY attempts=0 streak=0
+[2026-12-07T05:16:37.295Z] batch=- D1 RS485_RESPONSE state=COMMUNICATION_READY attempts=0 streak=0
+[2026-12-07T05:16:37.297Z] batch=- D1 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:16:37.316Z] batch=- D1 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:16:47.017Z] batch=- D2 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:16:47.063Z] batch=- D2 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:16:47.093Z] batch=- D3 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:16:47.169Z] batch=- D3 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:16:47.210Z] batch=- D4 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:16:47.266Z] batch=- D4 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:16:47.329Z] batch=- D5 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:16:47.433Z] batch=- D5 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:16:47.479Z] batch=- D6 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:16:47.570Z] batch=- D6 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:16:47.648Z] batch=- D1 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:16:47.724Z] batch=- D1 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:16:57.073Z] batch=- D2 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:16:57.166Z] batch=- D2 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:16:57.194Z] batch=- D3 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:16:57.215Z] batch=- D3 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:16:57.271Z] batch=- D4 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:16:57.283Z] batch=- D4 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:16:57.491Z] batch=- D5 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:16:57.514Z] batch=- D5 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:16:57.582Z] batch=- D6 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:16:57.610Z] batch=- D6 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:16:57.733Z] batch=- D1 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:16:57.745Z] batch=- D1 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:17:07.181Z] batch=- D2 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:17:07.191Z] batch=- D2 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:17:07.226Z] batch=- D3 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:17:07.231Z] batch=- D3 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:17:07.301Z] batch=- D4 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:17:07.325Z] batch=- D4 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:17:07.527Z] batch=- D5 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:17:07.531Z] batch=- D5 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:17:07.618Z] batch=- D6 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:17:07.625Z] batch=- D6 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:17:07.753Z] batch=- D1 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:17:07.757Z] batch=- D1 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:17:17.206Z] batch=- D2 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:17:17.210Z] batch=- D2 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:17:17.236Z] batch=- D3 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:17:17.240Z] batch=- D3 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:17:17.326Z] batch=- D4 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:17:17.332Z] batch=- D4 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:17:17.538Z] batch=- D5 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:17:17.542Z] batch=- D5 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:17:17.628Z] batch=- D6 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:17:17.632Z] batch=- D6 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:17:17.765Z] batch=- D1 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:17:17.769Z] batch=- D1 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:17:27.223Z] batch=- D2 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:17:27.244Z] batch=- D2 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:17:27.254Z] batch=- D3 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:17:27.297Z] batch=- D3 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:17:27.341Z] batch=- D4 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:17:27.344Z] batch=- D4 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:17:27.551Z] batch=- D5 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:17:27.563Z] batch=- D5 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:17:27.633Z] batch=- D6 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:17:27.638Z] batch=- D6 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:17:27.778Z] batch=- D1 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:17:27.790Z] batch=- D1 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:17:37.255Z] batch=- D2 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:17:37.263Z] batch=- D2 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:17:37.317Z] batch=- D3 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:17:37.325Z] batch=- D3 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:17:37.362Z] batch=- D4 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:17:37.369Z] batch=- D4 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:17:37.572Z] batch=- D5 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:17:37.581Z] batch=- D5 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:17:37.647Z] batch=- D6 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:17:37.666Z] batch=- D6 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:17:37.798Z] batch=- D1 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:17:37.807Z] batch=- D1 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:17:47.276Z] batch=- D2 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:17:47.283Z] batch=- D2 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:17:47.337Z] batch=- D3 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:17:47.341Z] batch=- D3 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:17:47.372Z] batch=- D4 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:17:47.374Z] batch=- D4 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:17:47.595Z] batch=- D5 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:17:47.599Z] batch=- D5 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:17:47.671Z] batch=- D6 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:17:47.674Z] batch=- D6 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:17:47.823Z] batch=- D1 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:17:47.825Z] batch=- D1 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:17:57.299Z] batch=- D2 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:17:57.301Z] batch=- D2 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:17:57.344Z] batch=- D3 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:17:57.346Z] batch=- D3 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:17:57.375Z] batch=- D4 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:17:57.378Z] batch=- D4 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:17:57.602Z] batch=- D5 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:17:57.605Z] batch=- D5 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:17:57.678Z] batch=- D6 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:17:57.681Z] batch=- D6 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:17:57.832Z] batch=- D1 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:17:57.834Z] batch=- D1 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:18:07.316Z] batch=- D2 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:18:07.318Z] batch=- D2 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:18:07.361Z] batch=- D3 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:18:07.364Z] batch=- D3 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:18:07.391Z] batch=- D4 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:18:07.394Z] batch=- D4 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:18:07.618Z] batch=- D5 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:18:07.620Z] batch=- D5 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:18:07.685Z] batch=- D6 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:18:07.687Z] batch=- D6 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:18:07.845Z] batch=- D1 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:18:07.848Z] batch=- D1 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:18:17.322Z] batch=- D2 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:18:17.326Z] batch=- D2 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:18:17.367Z] batch=- D3 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:18:17.369Z] batch=- D3 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:18:17.397Z] batch=- D4 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:18:17.399Z] batch=- D4 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:18:17.625Z] batch=- D5 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:18:17.630Z] batch=- D5 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:18:17.701Z] batch=- D6 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:18:17.703Z] batch=- D6 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:18:17.852Z] batch=- D1 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:18:17.858Z] batch=- D1 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:18:27.336Z] batch=- D2 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:18:27.341Z] batch=- D2 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:18:27.381Z] batch=- D3 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:18:27.383Z] batch=- D3 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:18:27.411Z] batch=- D4 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:18:27.415Z] batch=- D4 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:18:27.638Z] batch=- D5 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:18:27.642Z] batch=- D5 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:18:27.713Z] batch=- D6 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:18:27.718Z] batch=- D6 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:18:27.864Z] batch=- D1 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:18:27.868Z] batch=- D1 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:18:37.357Z] batch=- D2 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:18:37.364Z] batch=- D2 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:18:37.388Z] batch=- D3 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:18:37.401Z] batch=- D3 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:18:37.417Z] batch=- D4 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:18:37.427Z] batch=- D4 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:18:37.646Z] batch=- D5 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:18:37.650Z] batch=- D5 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:18:37.722Z] batch=- D6 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:18:37.726Z] batch=- D6 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:18:37.874Z] batch=- D1 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:18:37.876Z] batch=- D1 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:18:45.762Z] batch=field-waveform-1796620725760-1 D1 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:18:45.767Z] batch=field-waveform-1796620725760-1 D2 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:18:45.771Z] batch=field-waveform-1796620725760-1 D3 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:18:45.775Z] batch=field-waveform-1796620725760-1 D4 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:18:45.777Z] batch=field-waveform-1796620725760-1 D5 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:18:45.780Z] batch=field-waveform-1796620725760-1 D6 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:18:45.786Z] batch=field-waveform-1796620725760-1 D1 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:18:45.789Z] batch=field-waveform-1796620725760-1 D2 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:18:45.790Z] batch=field-waveform-1796620725760-1 D3 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:18:45.791Z] batch=field-waveform-1796620725760-1 D4 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:18:45.792Z] batch=field-waveform-1796620725760-1 D5 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:18:45.795Z] batch=field-waveform-1796620725760-1 D6 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:18:47.378Z] batch=field-waveform-1796620725760-1 D2 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:18:47.381Z] batch=field-waveform-1796620725760-1 D2 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:18:47.407Z] batch=field-waveform-1796620725760-1 D3 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:18:47.409Z] batch=field-waveform-1796620725760-1 D3 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:18:47.431Z] batch=field-waveform-1796620725760-1 D4 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:18:47.432Z] batch=field-waveform-1796620725760-1 D4 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:18:47.667Z] batch=field-waveform-1796620725760-1 D5 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:18:47.668Z] batch=field-waveform-1796620725760-1 D5 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:18:47.727Z] batch=field-waveform-1796620725760-1 D6 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:18:47.731Z] batch=field-waveform-1796620725760-1 D6 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:18:47.880Z] batch=field-waveform-1796620725760-1 D1 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:18:47.887Z] batch=field-waveform-1796620725760-1 D1 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:18:57.388Z] batch=field-waveform-1796620725760-1 D2 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:18:57.405Z] batch=field-waveform-1796620725760-1 D2 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:18:57.419Z] batch=field-waveform-1796620725760-1 D3 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:18:57.421Z] batch=field-waveform-1796620725760-1 D3 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:18:57.448Z] batch=field-waveform-1796620725760-1 D4 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:18:57.454Z] batch=field-waveform-1796620725760-1 D4 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:18:57.674Z] batch=field-waveform-1796620725760-1 D5 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:18:57.678Z] batch=field-waveform-1796620725760-1 D5 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:18:57.741Z] batch=field-waveform-1796620725760-1 D6 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:18:57.757Z] batch=field-waveform-1796620725760-1 D6 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:18:57.889Z] batch=field-waveform-1796620725760-1 D1 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:18:57.892Z] batch=field-waveform-1796620725760-1 D1 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:19:07.409Z] batch=field-waveform-1796620725760-1 D2 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:19:07.414Z] batch=field-waveform-1796620725760-1 D2 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:19:07.434Z] batch=field-waveform-1796620725760-1 D3 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:19:07.437Z] batch=field-waveform-1796620725760-1 D3 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:19:07.462Z] batch=field-waveform-1796620725760-1 D4 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:19:07.467Z] batch=field-waveform-1796620725760-1 D4 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:19:07.689Z] batch=field-waveform-1796620725760-1 D5 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:19:07.691Z] batch=field-waveform-1796620725760-1 D5 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:19:07.766Z] batch=field-waveform-1796620725760-1 D6 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:19:07.770Z] batch=field-waveform-1796620725760-1 D6 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:19:07.902Z] batch=field-waveform-1796620725760-1 D1 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:19:07.905Z] batch=field-waveform-1796620725760-1 D1 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:19:12.452Z] batch=field-waveform-1796620725760-1 D2 FIRST_FRAME state=FIRST_FRAME_RECEIVED attempts=1 streak=1
+[2026-12-07T05:19:12.452Z] batch=field-waveform-1796620725760-1 D2 FIRST_VALID_SAMPLE state=FIRST_FRAME_RECEIVED attempts=1 streak=1
+[2026-12-07T05:19:12.526Z] batch=field-waveform-1796620725760-1 D3 FIRST_FRAME state=FIRST_FRAME_RECEIVED attempts=1 streak=1
+[2026-12-07T05:19:12.526Z] batch=field-waveform-1796620725760-1 D3 FIRST_VALID_SAMPLE state=FIRST_FRAME_RECEIVED attempts=1 streak=1
+[2026-12-07T05:19:12.559Z] batch=field-waveform-1796620725760-1 D4 FIRST_FRAME state=FIRST_FRAME_RECEIVED attempts=1 streak=1
+[2026-12-07T05:19:12.559Z] batch=field-waveform-1796620725760-1 D4 FIRST_VALID_SAMPLE state=FIRST_FRAME_RECEIVED attempts=1 streak=1
+[2026-12-07T05:19:12.757Z] batch=field-waveform-1796620725760-1 D2 CHANNEL_SYNC_OK state=TEST_READY attempts=1 streak=5
+[2026-12-07T05:19:12.760Z] batch=field-waveform-1796620725760-1 D2 TEST_READY state=TEST_READY attempts=1 streak=5
+[2026-12-07T05:19:12.767Z] batch=field-waveform-1796620725760-1 D5 FIRST_FRAME state=FIRST_FRAME_RECEIVED attempts=1 streak=1
+[2026-12-07T05:19:12.767Z] batch=field-waveform-1796620725760-1 D5 FIRST_VALID_SAMPLE state=FIRST_FRAME_RECEIVED attempts=1 streak=1
+[2026-12-07T05:19:12.835Z] batch=field-waveform-1796620725760-1 D3 CHANNEL_SYNC_OK state=TEST_READY attempts=1 streak=5
+[2026-12-07T05:19:12.836Z] batch=field-waveform-1796620725760-1 D3 TEST_READY state=TEST_READY attempts=1 streak=5
+[2026-12-07T05:19:12.892Z] batch=field-waveform-1796620725760-1 D4 CHANNEL_SYNC_OK state=TEST_READY attempts=1 streak=5
+[2026-12-07T05:19:12.893Z] batch=field-waveform-1796620725760-1 D4 TEST_READY state=TEST_READY attempts=1 streak=5
+[2026-12-07T05:19:12.899Z] batch=field-waveform-1796620725760-1 D6 FIRST_FRAME state=FIRST_FRAME_RECEIVED attempts=1 streak=1
+[2026-12-07T05:19:12.899Z] batch=field-waveform-1796620725760-1 D6 FIRST_VALID_SAMPLE state=FIRST_FRAME_RECEIVED attempts=1 streak=1
+[2026-12-07T05:19:13.001Z] batch=field-waveform-1796620725760-1 D5 CHANNEL_SYNC_OK state=TEST_READY attempts=1 streak=5
+[2026-12-07T05:19:13.002Z] batch=field-waveform-1796620725760-1 D5 TEST_READY state=TEST_READY attempts=1 streak=5
+[2026-12-07T05:19:13.043Z] batch=field-waveform-1796620725760-1 D1 FIRST_FRAME state=FIRST_FRAME_RECEIVED attempts=1 streak=1
+[2026-12-07T05:19:13.044Z] batch=field-waveform-1796620725760-1 D1 FIRST_VALID_SAMPLE state=FIRST_FRAME_RECEIVED attempts=1 streak=1
+[2026-12-07T05:19:13.154Z] batch=field-waveform-1796620725760-1 D6 CHANNEL_SYNC_OK state=TEST_READY attempts=1 streak=5
+[2026-12-07T05:19:13.154Z] batch=field-waveform-1796620725760-1 D6 TEST_READY state=TEST_READY attempts=1 streak=5
+[2026-12-07T05:19:13.257Z] batch=field-waveform-1796620725760-1 D1 CHANNEL_SYNC_OK state=TEST_READY attempts=1 streak=5
+[2026-12-07T05:19:13.258Z] batch=field-waveform-1796620725760-1 D1 TEST_READY state=TEST_READY attempts=1 streak=5
+[2026-12-07T05:19:24.083Z] batch=field-waveform-1796620725760-1 D5 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:19:24.085Z] batch=field-waveform-1796620725760-1 D5 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:19:24.101Z] batch=field-waveform-1796620725760-1 D4 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:19:24.111Z] batch=field-waveform-1796620725760-1 D4 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:19:24.115Z] batch=field-waveform-1796620725760-1 D2 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:19:24.121Z] batch=field-waveform-1796620725760-1 D2 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:19:24.124Z] batch=field-waveform-1796620725760-1 D3 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:19:24.127Z] batch=field-waveform-1796620725760-1 D3 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:19:24.130Z] batch=field-waveform-1796620725760-1 D6 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:19:24.131Z] batch=field-waveform-1796620725760-1 D6 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:19:24.193Z] batch=field-waveform-1796620725760-1 D1 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:19:24.205Z] batch=field-waveform-1796620725760-1 D1 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:19:29.197Z] batch=field-waveform-1796620725760-1 D5 FIRST_FRAME state=FIRST_FRAME_RECEIVED attempts=1 streak=1
+[2026-12-07T05:19:29.198Z] batch=field-waveform-1796620725760-1 D5 FIRST_VALID_SAMPLE state=FIRST_FRAME_RECEIVED attempts=1 streak=1
+[2026-12-07T05:19:29.211Z] batch=field-waveform-1796620725760-1 D4 FIRST_FRAME state=FIRST_FRAME_RECEIVED attempts=1 streak=1
+[2026-12-07T05:19:29.211Z] batch=field-waveform-1796620725760-1 D4 FIRST_VALID_SAMPLE state=FIRST_FRAME_RECEIVED attempts=1 streak=1
+[2026-12-07T05:19:29.218Z] batch=field-waveform-1796620725760-1 D6 FIRST_FRAME state=FIRST_FRAME_RECEIVED attempts=1 streak=1
+[2026-12-07T05:19:29.218Z] batch=field-waveform-1796620725760-1 D6 FIRST_VALID_SAMPLE state=FIRST_FRAME_RECEIVED attempts=1 streak=1
+[2026-12-07T05:19:29.226Z] batch=field-waveform-1796620725760-1 D2 FIRST_FRAME state=FIRST_FRAME_RECEIVED attempts=1 streak=1
+[2026-12-07T05:19:29.226Z] batch=field-waveform-1796620725760-1 D2 FIRST_VALID_SAMPLE state=FIRST_FRAME_RECEIVED attempts=1 streak=1
+[2026-12-07T05:19:29.235Z] batch=field-waveform-1796620725760-1 D3 FIRST_FRAME state=FIRST_FRAME_RECEIVED attempts=1 streak=1
+[2026-12-07T05:19:29.235Z] batch=field-waveform-1796620725760-1 D3 FIRST_VALID_SAMPLE state=FIRST_FRAME_RECEIVED attempts=1 streak=1
+[2026-12-07T05:19:29.282Z] batch=field-waveform-1796620725760-1 D1 FIRST_FRAME state=FIRST_FRAME_RECEIVED attempts=1 streak=1
+[2026-12-07T05:19:29.284Z] batch=field-waveform-1796620725760-1 D1 FIRST_VALID_SAMPLE state=FIRST_FRAME_RECEIVED attempts=1 streak=1
+[2026-12-07T05:19:29.425Z] batch=field-waveform-1796620725760-1 D5 CHANNEL_SYNC_OK state=TEST_READY attempts=1 streak=5
+[2026-12-07T05:19:29.426Z] batch=field-waveform-1796620725760-1 D5 TEST_READY state=TEST_READY attempts=1 streak=5
+[2026-12-07T05:19:29.483Z] batch=field-waveform-1796620725760-1 D4 CHANNEL_SYNC_OK state=TEST_READY attempts=1 streak=5
+[2026-12-07T05:19:29.502Z] batch=field-waveform-1796620725760-1 D4 TEST_READY state=TEST_READY attempts=1 streak=5
+[2026-12-07T05:19:29.519Z] batch=field-waveform-1796620725760-1 D6 CHANNEL_SYNC_OK state=TEST_READY attempts=1 streak=5
+[2026-12-07T05:19:29.519Z] batch=field-waveform-1796620725760-1 D6 TEST_READY state=TEST_READY attempts=1 streak=5
+[2026-12-07T05:19:29.528Z] batch=field-waveform-1796620725760-1 D2 CHANNEL_SYNC_OK state=TEST_READY attempts=1 streak=5
+[2026-12-07T05:19:29.529Z] batch=field-waveform-1796620725760-1 D2 TEST_READY state=TEST_READY attempts=1 streak=5
+[2026-12-07T05:19:29.535Z] batch=field-waveform-1796620725760-1 D3 CHANNEL_SYNC_OK state=TEST_READY attempts=1 streak=5
+[2026-12-07T05:19:29.535Z] batch=field-waveform-1796620725760-1 D3 TEST_READY state=TEST_READY attempts=1 streak=5
+[2026-12-07T05:19:29.543Z] batch=field-waveform-1796620725760-1 D1 CHANNEL_SYNC_OK state=TEST_READY attempts=1 streak=5
+[2026-12-07T05:19:29.543Z] batch=field-waveform-1796620725760-1 D1 TEST_READY state=TEST_READY attempts=1 streak=5
+[2026-12-07T05:20:23.532Z] batch=field-waveform-1796620725760-1 D3 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:20:23.544Z] batch=field-waveform-1796620725760-1 D3 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:20:23.553Z] batch=field-waveform-1796620725760-1 D5 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:20:23.561Z] batch=field-waveform-1796620725760-1 D5 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:20:23.577Z] batch=field-waveform-1796620725760-1 D4 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:20:23.604Z] batch=field-waveform-1796620725760-1 D4 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:20:23.615Z] batch=field-waveform-1796620725760-1 D6 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:20:23.635Z] batch=field-waveform-1796620725760-1 D6 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:20:23.643Z] batch=field-waveform-1796620725760-1 D1 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:20:23.673Z] batch=field-waveform-1796620725760-1 D1 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:20:23.709Z] batch=field-waveform-1796620725760-1 D2 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:20:23.720Z] batch=field-waveform-1796620725760-1 D2 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:20:33.647Z] batch=field-waveform-1796620725760-1 D3 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:20:33.651Z] batch=field-waveform-1796620725760-1 D3 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:20:33.659Z] batch=field-waveform-1796620725760-1 D5 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:20:33.662Z] batch=field-waveform-1796620725760-1 D5 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:20:33.666Z] batch=field-waveform-1796620725760-1 D4 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:20:33.670Z] batch=field-waveform-1796620725760-1 D4 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:20:33.675Z] batch=field-waveform-1796620725760-1 D6 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:20:33.678Z] batch=field-waveform-1796620725760-1 D6 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:20:33.953Z] batch=field-waveform-1796620725760-1 D1 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:20:33.964Z] batch=field-waveform-1796620725760-1 D1 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:20:33.970Z] batch=field-waveform-1796620725760-1 D2 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:20:33.976Z] batch=field-waveform-1796620725760-1 D2 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:20:38.816Z] batch=field-waveform-1796620725760-1 D6 FIRST_FRAME state=FIRST_FRAME_RECEIVED attempts=1 streak=1
+[2026-12-07T05:20:38.819Z] batch=field-waveform-1796620725760-1 D6 FIRST_VALID_SAMPLE state=FIRST_FRAME_RECEIVED attempts=1 streak=1
+[2026-12-07T05:20:38.830Z] batch=field-waveform-1796620725760-1 D3 FIRST_FRAME state=FIRST_FRAME_RECEIVED attempts=1 streak=1
+[2026-12-07T05:20:38.831Z] batch=field-waveform-1796620725760-1 D3 FIRST_VALID_SAMPLE state=FIRST_FRAME_RECEIVED attempts=1 streak=1
+[2026-12-07T05:20:38.845Z] batch=field-waveform-1796620725760-1 D5 FIRST_FRAME state=FIRST_FRAME_RECEIVED attempts=1 streak=1
+[2026-12-07T05:20:38.845Z] batch=field-waveform-1796620725760-1 D5 FIRST_VALID_SAMPLE state=FIRST_FRAME_RECEIVED attempts=1 streak=1
+[2026-12-07T05:20:38.981Z] batch=field-waveform-1796620725760-1 D6 CHANNEL_SYNC_OK state=TEST_READY attempts=1 streak=5
+[2026-12-07T05:20:38.982Z] batch=field-waveform-1796620725760-1 D6 TEST_READY state=TEST_READY attempts=1 streak=5
+[2026-12-07T05:20:38.986Z] batch=field-waveform-1796620725760-1 D3 CHANNEL_SYNC_OK state=TEST_READY attempts=1 streak=5
+[2026-12-07T05:20:38.987Z] batch=field-waveform-1796620725760-1 D3 TEST_READY state=TEST_READY attempts=1 streak=5
+[2026-12-07T05:20:39.111Z] batch=field-waveform-1796620725760-1 D5 CHANNEL_SYNC_OK state=TEST_READY attempts=1 streak=5
+[2026-12-07T05:20:39.128Z] batch=field-waveform-1796620725760-1 D5 TEST_READY state=TEST_READY attempts=1 streak=5
+[2026-12-07T05:20:39.138Z] batch=field-waveform-1796620725760-1 D2 FIRST_FRAME state=FIRST_FRAME_RECEIVED attempts=1 streak=1
+[2026-12-07T05:20:39.139Z] batch=field-waveform-1796620725760-1 D2 FIRST_VALID_SAMPLE state=FIRST_FRAME_RECEIVED attempts=1 streak=1
+[2026-12-07T05:20:39.528Z] batch=field-waveform-1796620725760-1 D2 CHANNEL_SYNC_OK state=TEST_READY attempts=1 streak=5
+[2026-12-07T05:20:39.528Z] batch=field-waveform-1796620725760-1 D2 TEST_READY state=TEST_READY attempts=1 streak=5
+[2026-12-07T05:20:43.731Z] batch=field-waveform-1796620725760-1 D4 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:20:43.737Z] batch=field-waveform-1796620725760-1 D4 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:20:44.084Z] batch=field-waveform-1796620725760-1 D1 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:20:44.087Z] batch=field-waveform-1796620725760-1 D1 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:20:49.013Z] batch=field-waveform-1796620725760-1 D4 FIRST_FRAME state=FIRST_FRAME_RECEIVED attempts=1 streak=1
+[2026-12-07T05:20:49.013Z] batch=field-waveform-1796620725760-1 D4 FIRST_VALID_SAMPLE state=FIRST_FRAME_RECEIVED attempts=1 streak=1
+[2026-12-07T05:20:49.176Z] batch=field-waveform-1796620725760-1 D4 CHANNEL_SYNC_OK state=TEST_READY attempts=1 streak=5
+[2026-12-07T05:20:49.176Z] batch=field-waveform-1796620725760-1 D4 TEST_READY state=TEST_READY attempts=1 streak=5
+[2026-12-07T05:20:49.421Z] batch=field-waveform-1796620725760-1 D1 FIRST_FRAME state=FIRST_FRAME_RECEIVED attempts=1 streak=1
+[2026-12-07T05:20:49.421Z] batch=field-waveform-1796620725760-1 D1 FIRST_VALID_SAMPLE state=FIRST_FRAME_RECEIVED attempts=1 streak=1
+[2026-12-07T05:20:49.458Z] batch=field-waveform-1796620725760-1 D1 CHANNEL_SYNC_OK state=TEST_READY attempts=1 streak=5
+[2026-12-07T05:20:49.459Z] batch=field-waveform-1796620725760-1 D1 TEST_READY state=TEST_READY attempts=1 streak=5
+[2026-12-07T05:21:14.385Z] batch=field-waveform-1796620725760-1 D4 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:21:14.386Z] batch=field-waveform-1796620725760-1 D4 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
+[2026-12-07T05:21:14.393Z] batch=field-waveform-1796620725760-1 D1 MODE_SWITCH_START state=MODE_SWITCHING attempts=1 streak=0 attempt=1
+[2026-12-07T05:21:14.394Z] batch=field-waveform-1796620725760-1 D1 MODE_SWITCH_OK state=MODE_SWITCH_OK attempts=1 streak=0
