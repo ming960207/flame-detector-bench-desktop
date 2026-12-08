@@ -1,0 +1,10 @@
+Flame detector bench automatic diagnostic upload
+Captured: 2026-12-08T01:31:59.501Z
+Batch: field-waveform-1796693364591-7
+Repository: ming960207/flame-detector-bench-desktop
+Branch: refactor/unified-backend
+Result directory: D:\上位机界面原型版\flame-detector-bench-desktop\server\logs
+Desktop log directory: D:\上位机界面原型版\flame-detector-bench-desktop\server\logs
+File count: 2
+backend/test-results-2026-12-08.log: source=D:\上位机界面原型版\flame-detector-bench-desktop\server\logs\test-results-2026-12-08.log; bytes=71705-86419; truncated=no
+backend/detector-lifecycle.log: source=D:\上位机界面原型版\flame-detector-bench-desktop\server\logs\detector-lifecycle.log; bytes=121758992-121802873; truncated=no
